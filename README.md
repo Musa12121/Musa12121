@@ -1,8 +1,8 @@
 <h1 align="left">Frontend Developer</h1>
 
-<p align="left">Hi, I'm Musa 👋</p>
+<p align="left">Hi, I'm Musa</p>
 
-<h2 align="left">👨‍💻 About Me</h2>
+<h2 align="left">About Me</h2>
 
 <p align="left">
   💻 I build responsive web applications with JavaScript, TypeScript, and React.<br><br>
