@@ -1,35 +1,27 @@
-<h1 data-importer="text" align="left">Frontend Developer</h1>
+<h1 align="left">Frontend Developer</h1>
 
-###
+<p align="left">Hi, I'm Musa 👋</p>
 
-<p data-importer="text" align="left">My name is Musa and I'm a frontend developer.</p>
+<h2 align="left">👨‍💻 About Me</h2>
 
-###
+<p align="left">
+  💻 I build responsive web applications with JavaScript, TypeScript, and React.<br><br>
+  📚 I'm currently learning Next.js and backend development with Express.<br><br>
+  🎯 My goal is to become a full-stack developer.
+</p>
 
-<h2 data-importer="text" align="left">About me</h2>
+<h2 align="left">⚙️ Tech Stack</h2>
 
-###
-
-<p data-importer="text" align="left">💻 I build: Responsive web applications with JavaScript, TypeScript, and React.<br><br>📚 Currently learning: Next.js and backend development with Express.<br><br>🎯 Goals: Become a skilled full-stack developer and contribute to open-source projects.<br><br>🛠️ Tech Stack:<br>1. HTML5<br>2. CSS3<br>3. JavaScript<br>4. TypeScript<br>5. React<br>6. Tailwind CSS</p>
-
-###
-
-<h2 data-importer="text" align="left">I code with</h2>
-
-###
-
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="Tailwind CSS" />
 </div>
-
-###
